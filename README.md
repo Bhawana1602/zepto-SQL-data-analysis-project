@@ -107,6 +107,13 @@ CREATE TABLE zepto (
 
 - Measured total inventory weight per product category
 
+## Future Enhancements
+- Connect SQL data to **Power BI/Tableau** for interactive dashboards
+- Add **predictive analysis** to forecast sales trends
+- Automate reports for **daily/weekly insights**
+- Optimize queries for **larger datasets**
+
+
 ## 👩‍💻 Author
 
 **Bhawana**
@@ -118,8 +125,3 @@ Aspiring Data Analyst | Excel • SQL • Power BI
 💻 GitHub: https://github.com/Bhawana1602
 
 
-## Future Enhancements
-- Connect SQL data to **Power BI/Tableau** for interactive dashboards
-- Add **predictive analysis** to forecast sales trends
-- Automate reports for **daily/weekly insights**
-- Optimize queries for **larger datasets**
