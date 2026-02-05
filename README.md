@@ -117,3 +117,9 @@ Aspiring Data Analyst | Excel • SQL • Power BI
 🔗 LinkedIn: https://www.linkedin.com/in/bhawana-12677b382/
 💻 GitHub: https://github.com/Bhawana1602
 
+
+## Future Enhancements
+- Connect SQL data to **Power BI/Tableau** for interactive dashboards
+- Add **predictive analysis** to forecast sales trends
+- Automate reports for **daily/weekly insights**
+- Optimize queries for **larger datasets**
