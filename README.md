@@ -1,6 +1,8 @@
 # 🛒 Zepto E-commerce SQL Data Analysis Project
 This is a complete, real-world data analysis project based on an e-commerce inventory dataset scraped from [Zepto](https://www.zeptonow.com/) — one of India’s fastest-growing quick-commerce startups. Using SQL, the project extracts meaningful insights from raw sales data, helping to understand trends, customer behavior, and operational performance.
 
+----------------------------------------------------------------------------------
+
 ## 📌 Project Overview
 
 The goal is to focus on:
@@ -13,10 +15,14 @@ The goal is to focus on:
 
 ✅ Write **business-driven SQL queries** to derive insights around **pricing, inventory, stock availability, revenue** and more
 
+----------------------------------------------------------------------------------
+
 ## 📁 Dataset Overview
 The dataset was sourced from [Kaggle](https://www.kaggle.com/datasets/palvinder2006/zepto-inventory-dataset/data?select=zepto_v2.csv) and was originally scraped from Zepto’s official product listings. It mimics what you’d typically encounter in a real-world e-commerce inventory system.
 
 Each row represents a unique SKU (Stock Keeping Unit) for a product. Duplicate product names exist because the same product may appear multiple times in different package sizes, weights, discounts, or categories to improve visibility – exactly how real catalog data looks.
+
+----------------------------------------------------------------------------------
 
 🧾 Columns:
 - **sku_id:** Unique identifier for each product entry (Synthetic Primary Key)
@@ -38,6 +44,8 @@ Each row represents a unique SKU (Stock Keeping Unit) for a product. Duplicate p
 - **outOfStock:** Boolean flag indicating stock availability
 
 - **quantity:** Number of units per package (mixed with grams for loose produce)
+
+----------------------------------------------------------------------------------
 
 ## 🔧 Project Workflow
 
@@ -107,21 +115,27 @@ CREATE TABLE zepto (
 
 - Measured total inventory weight per product category
 
+----------------------------------------------------------------------------------
+
 ## Future Enhancements
 - Connect SQL data to **Power BI/Tableau** for interactive dashboards
 - Add **predictive analysis** to forecast sales trends
 - Automate reports for **daily/weekly insights**
 - Optimize queries for **larger datasets**
 
+----------------------------------------------------------------------------------
 
-## 👩‍💻 Author
+# 👩‍💻 Author
 
 **Bhawana**
 
-Aspiring Data Analyst | Excel • SQL • Power BI  
+Aspiring Data Analyst | Excel • SQL • Power BI • Python
 
 📧 Email: bhawna.160204@gmail.com  
-🔗 LinkedIn: https://www.linkedin.com/in/bhawana-12677b382/
+🔗 LinkedIn: https://www.linkedin.com/in/bhawana-12677b382/  
 💻 GitHub: https://github.com/Bhawana1602
 
+----------------------------------------------------------------------------------
+
+⭐ If you found this project helpful, consider giving it a star!
 
